@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  /* Base */
+  --background: #0b1020;          /* preto suave */
+  --foreground: #e5e5e5;          /* texto principal */
+
+  /* Verde (principal do sistema) */
+  --primary: #22c55e;             /* verde tech */
+  --primary-hover: #16a34a;
+  --primary-muted: #15803d;
+
+  /* Secundário / superfícies */
+  --secondary: #101828;           /* cinza azulado elegante */
+  --secondary-hover: #10182880;
+
+  /* Destaques */
+  --accent: #4ade80;              /* verde claro */
+  --accent-soft: #bbf7d0;
+
+  /* Estados */
+  --success: #22c55e;
+  --warning: #facc15;
+  --error: #ef4444;
+  --info: #38bdf8;
+
+  /* Bordas e sombras */
+  --border: #2f2f2f;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-info: var(--info);
+
+  --color-border: var(--border);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
